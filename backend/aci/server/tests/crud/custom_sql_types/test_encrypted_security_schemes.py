@@ -47,7 +47,7 @@ def test_app_table_security_schemes_column_encryption(db_session: Session) -> No
 
     # When - Clear session and retrieve the App
     db_session.expunge_all()
-    retrieved_app = db_session.query(App).filter_by(name="test_app").first()
+    retrieved_app = db_session.queryInner(App).filter_by(name="test_app").first()
     assert retrieved_app is not None
 
     # Then - the app retrieved from the database should have the same client secret
@@ -113,7 +113,7 @@ def test_app_configuration_table_security_scheme_overrides_column_encryption(
     # When - Clear session and retrieve the AppConfiguration
     app_config_id = app_config.id
     db_session.expunge_all()
-    retrieved_app_config = db_session.query(AppConfiguration).filter_by(id=app_config_id).first()
+    retrieved_app_config = db_session.queryInner(AppConfiguration).filter_by(id=app_config_id).first()
     assert retrieved_app_config is not None
 
     # Then - the app config retrieved from the database should have the same client secret
@@ -190,7 +190,7 @@ def test_app_table_security_schemes_column_mutable_dict_detection(db_session: Se
 
     # Then - The change is detected and saved to the database
     db_session.expunge_all()
-    retrieved_app = db_session.query(App).filter_by(name="test_app").first()
+    retrieved_app = db_session.queryInner(App).filter_by(name="test_app").first()
     assert retrieved_app is not None
     assert (
         retrieved_app.security_schemes[SecurityScheme.OAUTH2]["authorize_url"] == new_authorize_url
@@ -246,7 +246,7 @@ def test_app_configuration_table_security_scheme_overrides_column_mutable_dict_d
     # Then - The change is detected and saved to the database
     app_config_id = app_config.id
     db_session.expunge_all()
-    retrieved_app_config = db_session.query(AppConfiguration).filter_by(id=app_config_id).first()
+    retrieved_app_config = db_session.queryInner(AppConfiguration).filter_by(id=app_config_id).first()
     assert retrieved_app_config is not None
     assert (
         retrieved_app_config.security_scheme_overrides[SecurityScheme.OAUTH2]["authorize_url"]

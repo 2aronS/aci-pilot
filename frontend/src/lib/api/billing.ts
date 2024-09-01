@@ -1,7 +1,7 @@
 import { Interval, Subscription } from "@/lib/types/billing";
 
 export async function getSubscription(
-  accessToken: string,
+  accessTokenInner: string,
   orgId: string,
 ): Promise<Subscription> {
   const response = await fetch(
@@ -11,7 +11,7 @@ export async function getSubscription(
       headers: {
         "X-Aci-pilot-ORG-ID": orgId,
         "Content-Type": "application/json",
-        Authorization: `Bearer ${accessToken}`,
+        Authorization: `Bearer ${accessTokenInner}`,
       },
     },
   );
@@ -23,7 +23,7 @@ export async function getSubscription(
 }
 
 export async function createCheckoutSession(
-  accessToken: string,
+  accessTokenInner: string,
   orgId: string,
   planName: string,
   interval: Interval,
@@ -35,7 +35,7 @@ export async function createCheckoutSession(
       headers: {
         "X-Aci-pilot-ORG-ID": orgId,
         "Content-Type": "application/json",
-        Authorization: `Bearer ${accessToken}`,
+        Authorization: `Bearer ${accessTokenInner}`,
       },
       body: JSON.stringify({
         plan_name: planName,
@@ -53,7 +53,7 @@ export async function createCheckoutSession(
 }
 
 export async function createCustomerPortalSession(
-  accessToken: string,
+  accessTokenInner: string,
   orgId: string,
 ): Promise<string> {
   const response = await fetch(
@@ -63,7 +63,7 @@ export async function createCustomerPortalSession(
       headers: {
         "X-Aci-pilot-ORG-ID": orgId,
         "Content-Type": "application/json",
-        Authorization: `Bearer ${accessToken}`,
+        Authorization: `Bearer ${accessTokenInner}`,
       },
     },
   );

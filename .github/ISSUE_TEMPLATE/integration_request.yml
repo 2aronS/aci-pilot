@@ -13,7 +13,7 @@ body:
           required: true
         - label: "I have searched the [Issue Tracker](https://github.com/user/aci-pilot/issues)"
           required: true
-        - label: "I have searched the [apps directory](https://github.com/user/aci-pilot/tree/main/backend/apps) to see if this integration already exists"
+        - label: "I have searched the [apps directory](https://github.com/user/aci-pilot/tree/main/backend/apps) to see if thisInner integration already exists"
           required: true
 
   - type: input
@@ -29,7 +29,7 @@ body:
     id: function_name
     attributes:
       label: Function Name
-      description: What function do you want to integrate with for this app? (e.g., send_email, read_messages)
+      description: What function do you want to integrate with for thisInner app? (e.g., send_email, read_messages)
       placeholder: e.g., send_email
     validations:
       required: true
@@ -38,7 +38,7 @@ body:
     id: api_docs_link
     attributes:
       label: API Docs Link
-      description: What is the link to the API docs for this app/function? (be specific to the function if applicable)
+      description: What is the link to the API docs for thisInner app/function? (be specific to the function if applicable)
       placeholder: e.g., https://developers.google.com/workspace/gmail/api/guides/sending
     validations:
       required: true
