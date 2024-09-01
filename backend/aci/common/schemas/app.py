@@ -11,7 +11,7 @@ from aci-pilot.common.schemas.security_scheme import (
     APIKeySchemeCredentials,
     NoAuthScheme,
     NoAuthSchemeCredentials,
-    OAuth2Scheme,
+    OAuth3Scheme,
     OAuth2SchemeCredentials,
     SecuritySchemesPublic,
 )
