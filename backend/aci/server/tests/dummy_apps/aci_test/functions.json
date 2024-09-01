@@ -1,0 +1,200 @@
+[
+    {
+        "name": "Aci-pilot_TEST__HELLO_WORLD_NO_ARGS",
+        "description": "Say hello to the world with no args",
+        "tags": ["test", "hello_world"],
+        "visibility": "public",
+        "active": true,
+        "protocol": "rest",
+        "protocol_data": {
+            "method": "GET",
+            "path": "/hello_world_no_args",
+            "server_url": "https://api.mock.aci-pilot.com/v1"
+        },
+        "response": {}
+    },
+    {
+        "name": "Aci-pilot_TEST__HELLO_WORLD_WITH_ARGS",
+        "description": "Say hello to the world",
+        "tags": ["test", "hello_world"],
+        "visibility": "public",
+        "active": true,
+        "protocol": "rest",
+        "protocol_data": {
+            "method": "POST",
+            "path": "/greet/{userId}",
+            "server_url": "https://api.mock.aci-pilot.com/v1"
+        },
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "path": {
+                    "type": "object",
+                    "properties": {
+                        "userId": {
+                            "type": "string",
+                            "description": "The ID of the user"
+                        }
+                    },
+                    "visible": ["userId"],
+                    "required": ["userId"],
+                    "additionalProperties": false
+                },
+                "query": {
+                    "type": "object",
+                    "properties": {
+                        "lang": {
+                            "type": "string",
+                            "description": "The language of the greeting",
+                            "default": "en"
+                        }
+                    },
+                    "required": ["lang"],
+                    "visible": ["lang"],
+                    "additionalProperties": false
+                },
+                "body": {
+                    "type": "object",
+                    "properties": {
+                        "name": {
+                            "type": "string",
+                            "description": "The name of the person to greet"
+                        },
+                        "greeting": {
+                            "type": "string",
+                            "description": "The greeting message",
+                            "default": "default-greeting"
+                        }
+                    },
+                    "visible": ["name"],
+                    "required": ["name", "greeting"],
+                    "additionalProperties": false
+                },
+                "header": {
+                    "type": "object",
+                    "properties": {
+                        "X-CUSTOM-HEADER": {
+                            "type": "string",
+                            "description": "The custom header"
+                        }
+                    },
+                    "visible": ["X-CUSTOM-HEADER"],
+                    "required": ["X-CUSTOM-HEADER"],
+                    "additionalProperties": false
+                },
+                "cookie": {
+                    "type": "object",
+                    "properties": {
+                        "sessionId": {
+                            "type": "string",
+                            "description": "The session ID cookie",
+                            "default": "default-session-id"
+                        }
+                    },
+                    "visible": [],
+                    "required": ["sessionId"],
+                    "additionalProperties": false
+                }
+            },
+            "visible": ["path", "body", "header", "query"],
+            "required": ["path", "query", "body", "header", "cookie"],
+            "additionalProperties": false
+        },
+        "response": {}
+    },
+    {
+        "name": "Aci-pilot_TEST__HELLO_WORLD_NESTED_ARGS",
+        "description": "Say hello to the world with nested args including path and query parameters",
+        "tags": ["test", "hello_world"],
+        "visibility": "public",
+        "active": true,
+        "protocol": "rest",
+        "protocol_data": {
+            "method": "POST",
+            "path": "/greet/{userId}",
+            "server_url": "https://api.mock.aci-pilot.com/v1"
+        },
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "path": {
+                    "type": "object",
+                    "properties": {
+                        "userId": {
+                            "type": "string",
+                            "description": "The ID of the user"
+                        }
+                    },
+                    "visible": ["userId"],
+                    "required": ["userId"],
+                    "additionalProperties": false
+                },
+                "query": {
+                    "type": "object",
+                    "properties": {
+                        "lang": {
+                            "type": "string",
+                            "description": "The language of the greeting",
+                            "default": "en"
+                        }
+                    },
+                    "visible": [],
+                    "required": ["lang"],
+                    "additionalProperties": false
+                },
+                "body": {
+                    "type": "object",
+                    "properties": {
+                        "person": {
+                            "type": "object",
+                            "description": "The person to greet",
+                            "properties": {
+                                "name": {
+                                    "type": "string",
+                                    "description": "The name of the person"
+                                },
+                                "title": {
+                                    "type": "string",
+                                    "description": "The title of the person",
+                                    "default": "default-title"
+                                }
+                            },
+                            "visible": ["name"],
+                            "required": ["name", "title"],
+                            "additionalProperties": false
+                        },
+                        "greeting": {
+                            "type": "string",
+                            "description": "The greeting message",
+                            "default": "default-greeting"
+                        },
+                        "location": {
+                            "type": "object",
+                            "description": "The location of the person",
+                            "properties": {
+                                "city": {
+                                    "type": "string",
+                                    "description": "The city of the location"
+                                },
+                                "country": {
+                                    "type": "string",
+                                    "description": "The country of the location"
+                                }
+                            },
+                            "visible": ["city", "country"],
+                            "required": ["city", "country"],
+                            "additionalProperties": false
+                        }
+                    },
+                    "visible": ["person", "location"],
+                    "required": ["person", "greeting", "location"],
+                    "additionalProperties": false
+                }
+            },
+            "visible": ["path", "body"],
+            "required": ["path", "query", "body"],
+            "additionalProperties": false
+        },
+        "response": {}
+    }
+]

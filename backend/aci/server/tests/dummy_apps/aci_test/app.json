@@ -1,0 +1,33 @@
+{
+    "name": "Aci-pilot_TEST",
+    "display_name": "Aci-pilot Test",
+    "logo": "https://example.com/aci-pilot-logo.png",
+    "provider": "aci-pilot",
+    "version": "1.0.0",
+    "description": "Aci-pilot Test is a hypothetical application used to demonstrate how API schemas can be structured. It offers basic functionalities for testing purposes such as creating resources, retrieving data, and simulating user interactions.",
+    "security_schemes": {
+        "api_key": {
+            "location": "header",
+            "name": "X-Test-API-Key"
+        },
+        "oauth2": {
+            "location": "header",
+            "name": "Authorization",
+            "prefix": "Bearer",
+            "client_id": "mock_client_id",
+            "client_secret": "mock_client_secret",
+            "scope": "openid email profile",
+            "authorize_url": "https://api.mock.aci-pilot.com/v1/oauth2/authorize",
+            "access_token_url": "https://api.mock.aci-pilot.com/v1/oauth2/token",
+            "refresh_token_url": "https://api.mock.aci-pilot.com/v1/oauth2/refresh"
+        }
+    },
+    "default_security_credentials_by_scheme": {
+        "api_key": {
+            "secret_key": "default-shared-api-key"
+        }
+    },
+    "categories": ["testcategory", "utility"],
+    "visibility": "public",
+    "active": true
+}

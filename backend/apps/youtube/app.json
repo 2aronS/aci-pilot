@@ -1,0 +1,27 @@
+{
+  "name": "YOUTUBE",
+  "display_name": "YouTube",
+  "logo": "https://raw.githubusercontent.com/user/aipolabs-icons/refs/heads/main/apps/youtube.svg",
+  "provider": "Google LLC",
+  "version": "1.0.0",
+  "description": "YouTube API provides access to Google's streaming video repository, allowing you to search for videos, retrieve standard feeds, and manage YouTube subscriptions and playlists.",
+  "security_schemes": {
+    "oauth2": {
+      "location": "header",
+      "name": "Authorization",
+      "prefix": "Bearer",
+      "client_id": "{{ AIPOLABS_YOUTUBE_CLIENT_ID }}",
+      "client_secret": "{{ AIPOLABS_YOUTUBE_CLIENT_SECRET }}",
+      "scope": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.channel-memberships.creator https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtubepartner https://www.googleapis.com/auth/youtubepartner-channel-audit",
+      "authorize_url": "https://accounts.google.com/o/oauth2/v2/auth",
+      "access_token_url": "https://oauth2.googleapis.com/token",
+      "refresh_token_url": "https://oauth2.googleapis.com/token"
+    }
+  },
+  "default_security_credentials_by_scheme": {},
+  "categories": [
+    "Media"
+  ],
+  "visibility": "public",
+  "active": true
+}

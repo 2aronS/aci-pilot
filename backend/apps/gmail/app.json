@@ -1,0 +1,27 @@
+{
+  "name": "GMAIL",
+  "display_name": "Gmail",
+  "logo": "https://raw.githubusercontent.com/user/aipolabs-icons/refs/heads/main/apps/gmail.svg",
+  "provider": "Google",
+  "version": "1.0.0",
+  "description": "The Gmail API is a RESTful API that enables sending, reading, and managing emails. This integration allows sending emails on behalf of the user.",
+  "security_schemes": {
+    "oauth2": {
+      "location": "header",
+      "name": "Authorization",
+      "prefix": "Bearer",
+      "client_id": "{{ AIPOLABS_GMAIL_CLIENT_ID }}",
+      "client_secret": "{{ AIPOLABS_GMAIL_CLIENT_SECRET }}",
+      "scope": "https://www.googleapis.com/auth/gmail.labels https://www.googleapis.com/auth/gmail.send https://www.googleapis.com/auth/gmail.readonly https://www.googleapis.com/auth/gmail.compose https://www.googleapis.com/auth/gmail.insert https://www.googleapis.com/auth/gmail.modify https://mail.google.com/",
+      "authorize_url": "https://accounts.google.com/o/oauth2/v2/auth",
+      "access_token_url": "https://oauth2.googleapis.com/token",
+      "refresh_token_url": "https://oauth2.googleapis.com/token"
+    }
+  },
+  "default_security_credentials_by_scheme": {},
+  "categories": [
+    "Communication"
+  ],
+  "visibility": "public",
+  "active": true
+}

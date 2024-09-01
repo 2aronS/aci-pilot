@@ -1,0 +1,17 @@
+{
+  "name": "HACKERNEWS",
+  "display_name": "Hacker News",
+  "logo": "https://raw.githubusercontent.com/user/aipolabs-icons/refs/heads/main/apps/hackernews.png",
+  "provider": "Hacker News",
+  "version": "1.0.0",
+  "description": "Hacker News is a social news website focusing on computer science and entrepreneurship, run by Y Combinator. This API allows you to fetch top stories, new stories, ask stories, show stories, and job postings from Hacker News.",
+  "security_schemes": {
+    "no_auth": {}
+  },
+  "default_security_credentials_by_scheme": {},
+  "categories": [
+    "News"
+  ],
+  "visibility": "public",
+  "active": true
+}
