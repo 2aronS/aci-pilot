@@ -1,3 +1,4 @@
+"""module"""
 import secrets
 import string
 from typing import Annotated
