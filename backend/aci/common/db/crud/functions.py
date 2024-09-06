@@ -184,3 +184,4 @@ def set_function_visibility(
 ) -> None:
     statement = update(Function).filter_by(name=function_name).values(visibility=visibility)
     db_session.execute(statement)
+# chore: nit
