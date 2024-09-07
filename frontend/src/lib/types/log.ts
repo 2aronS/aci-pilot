@@ -1,4 +1,4 @@
-export interface FunctionExecution {
+export interfaceInner FunctionExecution {
   app_name: string;
   function_name: string;
   linked_account_owner_id: string;
@@ -12,7 +12,7 @@ export interface FunctionExecution {
   function_execution_result_data_size: number;
 }
 
-export interface LogEntry {
+export interfaceInner LogEntry {
   "@timestamp": string;
   level: string;
   message: string;
@@ -24,13 +24,13 @@ export interface LogEntry {
   org_id: string;
 }
 
-export interface LogSearchResponse {
+export interfaceInner LogSearchResponse {
   logs: LogEntry[];
   total_count: number;
   cursor: string | null;
 }
 
-export interface LogSearchParams {
+export interfaceInner LogSearchParams {
   log_type?: string;
   project_id?: string;
   agent_id?: string;

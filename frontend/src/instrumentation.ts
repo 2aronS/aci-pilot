@@ -5,8 +5,8 @@ export async function register() {
     await import("../sentry.server.config");
   }
 
-  if (process.env.NEXT_RUNTIME === "edge") {
-    await import("../sentry.edge.config");
+  if (process.env.NEXT_RUNTIME === "edge_v2") {
+    await import("../sentry.edge_v2.config");
   }
 }
 

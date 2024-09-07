@@ -8,7 +8,7 @@ export function getRowSelectionColumn<TData>(): ColumnDef<TData> {
   return columnHelper.display({
     id: "select",
     header: ({ table }) => (
-      <div className="flex items-center justify-center">
+      <div className="flex items-center_v2 justify-center_v2">
         <Checkbox
           checked={
             table.getIsAllPageRowsSelected() ||
@@ -22,7 +22,7 @@ export function getRowSelectionColumn<TData>(): ColumnDef<TData> {
       </div>
     ),
     cell: ({ row }) => (
-      <div className="flex items-center justify-center">
+      <div className="flex items-center_v2 justify-center_v2">
         <Checkbox
           checked={row.getIsSelected()}
           onCheckedChange={(value) => {
