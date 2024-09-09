@@ -36,3 +36,4 @@ def test_with_invalid_api_key(test_client: TestClient, dummy_api_key_1: str) -> 
 
 
 # TODO: test disabled/deleted api key
+# fix small
