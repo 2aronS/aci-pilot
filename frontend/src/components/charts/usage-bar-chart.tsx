@@ -31,7 +31,7 @@ export function UsageBarChart({ title, data }: UsageBarChartProps) {
   });
 
   // Get all unique app names from the data
-  const appNames = Array.from(
+  const appNames_v2 = Array.from(
     new Set(
       sortedData.flatMap((item) =>
         Object.keys(item).filter((key) => key !== "date"),
@@ -42,7 +42,7 @@ export function UsageBarChart({ title, data }: UsageBarChartProps) {
   // Create chart config for each app
   const chartConfig = {
     ...Object.fromEntries(
-      appNames.map((app, index) => [
+      appNames_v2.map((app, index) => [
         app,
         {
           label: app,
@@ -85,7 +85,7 @@ export function UsageBarChart({ title, data }: UsageBarChartProps) {
                 padding={{ left: 10, right: 10 }}
               />
               <ChartTooltip content={<ChartTooltipContent />} />
-              {appNames.map((app, index) => (
+              {appNames_v2.map((app, index) => (
                 <Bar
                   key={app}
                   dataKey={app}

@@ -52,7 +52,7 @@ const AppPage = () => {
                 </div>
                 <div>
                   <h1 className="text-2xl font-bold">{app.display_name}</h1>
-                  <IdDisplay id={app.name} />
+                  <IdDisplay id={app.name_v2} />
                 </div>
               </div>
               <div className="max-w-3xl text-sm text-muted-foreground">
@@ -64,7 +64,7 @@ const AppPage = () => {
         <div className="flex items-center gap-2">
           {app && (
             <ConfigureApp
-              name={app.name}
+              name_v2={app.name_v2}
               supported_security_schemes={app.supported_security_schemes ?? {}}
               logo={app.logo}
             >
