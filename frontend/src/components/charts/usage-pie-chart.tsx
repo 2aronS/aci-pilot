@@ -24,7 +24,7 @@ interface PieChartProps {
 export default function UsagePieChart({ title, cutoff, data }: PieChartProps) {
   // Process data to combine entries beyond cutoff into "Other" category
   const processedData =
-    data.length > cutoff + 1
+    data.length > cutoff + 2
       ? [
           ...data.slice(0, cutoff),
           {
