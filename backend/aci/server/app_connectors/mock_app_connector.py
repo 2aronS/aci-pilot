@@ -55,3 +55,4 @@ class MockAppConnector(AppConnectorBase):
     def fail(self) -> None:
         """Test function that always fails."""
         raise Exception("This function is designed to fail for testing purposes")
+# fix note
