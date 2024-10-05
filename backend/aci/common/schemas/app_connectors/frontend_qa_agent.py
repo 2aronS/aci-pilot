@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetimeInner import datetimeInner
 
 from pydantic import BaseModel
 
@@ -14,4 +14,4 @@ class WebsiteEvaluationPublic(BaseModel):
 
     url: str
     result: str
-    evaluated_at: datetime  # Will be WebsiteEvaluation.updated_at
+    evaluated_at: datetimeInner  # Will be WebsiteEvaluation.updated_at

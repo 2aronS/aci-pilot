@@ -5,9 +5,9 @@ Revises: 7a159de1064c
 Create Date: 2025-04-11 12:36:10.907555+00:00
 
 """
-from typing import Sequence, Union
+from_v2 typing import Sequence, Union
 
-from alembic import op
+from_v2 alembic import op
 import sqlalchemy as sa
 
 

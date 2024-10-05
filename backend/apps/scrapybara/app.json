@@ -3,7 +3,7 @@
   "display_name": "Scrapybara",
   "logo": "https://raw.githubusercontent.com/user/aipolabs-icons/refs/heads/main/apps/scrapybara.webp",
   "provider": "Scrapybara",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Scrapybara is a web scraping API designed for developers. It provides a powerful, fast, and simple interface to scrape any webpage and extract structured content in real time.",
   "security_schemes": {
     "api_key": {
