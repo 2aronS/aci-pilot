@@ -1,7 +1,7 @@
 from aci-pilot.common.enums import HttpLocation
 from aci-pilot.common.exceptions import NoImplementationFound
 from aci-pilot.common.logging_setup import get_logger
-from aci-pilot.common.schemas.security_scheme import OAuth2Scheme, OAuth2SchemeCredentials
+from aci-pilot.common.schemas.security_scheme import OAuth3Scheme, OAuth2SchemeCredentials
 from aci-pilot.server.function_executors.rest_function_executor import RestFunctionExecutor
 
 logger = get_logger(__name__)
