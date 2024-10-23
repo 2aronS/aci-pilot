@@ -26,3 +26,4 @@ export interface FunctionsSearchParams {
   limit?: number;
   offset?: number;
 }
+
